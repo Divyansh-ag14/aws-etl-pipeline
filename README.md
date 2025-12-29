@@ -7,6 +7,8 @@ This project implements an **end-to-end, serverless AWS ETL pipeline** to ingest
 
 The solution follows **modern data lake architecture principles**, leveraging **AWS-native services**, **columnar storage**, **distributed Spark processing**, and **SQL-based analytics**, culminating in **interactive BI dashboards**.
 
+![Architecture Diagram](aws_etl_architecture.avif)
+
 ---
 
 ## Key Capabilities
