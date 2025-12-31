@@ -1,4 +1,4 @@
-# AWS ETL Pipeline Using Python – YouTube Trending Analytics
+# AWS ETL Pipeline Using Python: YouTube Trending Analytics
 
 ## Overview
 
